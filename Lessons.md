@@ -1,0 +1,25 @@
+# Lessons
+
+### Telemetry:
+Lesson 0: Telemetry
+
+### Motors:
+Lesson 1: Creating and moving a motor
+Lesson 2: Controlling that motor with a gamepad
+Lesson 3: Controlling a motor based on position
+Lesson 4: Multiple motors
+Lesson 5: Motor modes
+Lesson 6: Controlling multiple motors with a single gamepad button
+
+### Servos:
+Lesson 7: Creating a 180˚ servo
+Lesson 8: Controlling a 180˚ servo with a gamepad
+Lesson 9: Creating a continuous rotation servo
+Lesson 10: Controlling a CRServo
+
+### Sensors:
+Lesson 11: Creating a simulated light sensor
+Lesson 12: Controlling motor speeds with a simulated light sensor
+
+
+More to be added in the future...
