@@ -6,15 +6,15 @@ To connect to any hardware device, you get it from the hardwareMap instance vari
 
 Ex:
 ```java
-@TeleOp(name="Lesson 2", group="Lessons")
-public class L2 extends OpMode {
+@TeleOp(name="Lesson 1", group="Lessons")
+public class L1 extends OpMode {
 
     //Declare hardware here. No need to initialize
     DcMotor exampleMotor;
 
-    public L2() {
+    public L1() {
         super();
-        LESSON = 2;
+        LESSON = 1;
     }
 
     @Override
