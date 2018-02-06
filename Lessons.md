@@ -1,6 +1,6 @@
 # Lessons
 
-[Lesson -1: Java Code Basics](Lesson--1/-Java-Code-Basics)
+[Lesson –1: Java Code Basics](Lesson-–1/-Java-Code-Basics)
 
 
 ### Telemetry:
