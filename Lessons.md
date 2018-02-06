@@ -1,6 +1,6 @@
 # Lessons
 
-[Lesson –1: Java Code Basics](Lesson--–1%3A-Java-Code-Basics)
+[Lesson –1: Java Code Basics](Lesson-–1%3A-Java-Code-Basics)
 
 
 ### Telemetry:
@@ -10,7 +10,7 @@
 
 ### Motors:
 
-Lesson 1: Creating and moving a motor
+[Lesson 1: Creating and moving a motor](Lesson-1%3A-Creating-and-moving-a-motor)
 
 Lesson 2: Controlling that motor with a gamepad
 
