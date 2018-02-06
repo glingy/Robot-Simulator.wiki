@@ -1,4 +1,4 @@
-# Lesson -1: Java Code Basics
+# Lesson –1: Java Code Basics
 Objects are the main focus of java. 
 Objects have methods and parameters, for example there could be an object representing a car which has the properties of its year, wheel size, and vehicle size while it has methods such as drive and turn. To access these methods and parameters, use a period after the name of an instance of the object.
 Ex:
