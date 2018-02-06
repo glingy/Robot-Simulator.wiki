@@ -1,1 +1,23 @@
 # Lesson 5: Motor modes
+
+So far, you have been using only the default mode of the motors, which is to run using the encoder `(RUN_USING_ENCODER)`. This will make the motor run, attempting to maintain a constant velocity and using more power if necessary to achieve that velocity. One of the other modes is `RUN_WITHOUT_ENCODER` which makes the motor use the specified amount of power, and go as fast as it is able, but not to drain more power from the battery. The third mode is `RUN_TO_POSITION`, which makes the motor move with a maximum speed of the speed set with `setPower` in the direction needed to get to the encoder position requested with `setTargetPosition`.
+
+Ex
+```java
+DcMotor mainMotor;
+
+@Override
+public void init() {
+     mainMotor = hardwareMap.dcMotor.get("Main Motor");
+     mainMotor.setMode(DcMotor.RUN_TO_POSITION);
+}
+
+@Override
+public void start() {
+     mainMotor.setTargetPosition(500); // set mainMotor target position to 500 encoder ticks, but does not start moving.
+     mainMotor.setPower(1); // move with full power.
+}
+```
+
+### Project:
+Make the mainMotor from the previous examples to run to 1000 encoder ticks if button A on gamepad 1 is pressed, 100 if neither is pressed, and -100 if button B on gamepad 1 is pressed.
