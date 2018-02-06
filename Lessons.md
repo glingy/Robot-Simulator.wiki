@@ -1,11 +1,11 @@
 # Lessons
 
-[Lesson –1: Java Code Basics](Lesson-–1/-Java-Code-Basics)
+[Lesson –1: Java Code Basics](Lesson-–1%3A-Java-Code-Basics)
 
 
 ### Telemetry:
 
-[Lesson 0: Telemetry](Lesson-0/-Telemetry)
+[Lesson 0: Telemetry](Lesson-0%3A-Telemetry)
 
 
 ### Motors:
