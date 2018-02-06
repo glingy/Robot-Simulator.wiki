@@ -29,9 +29,9 @@ Telemetry is used to log information back to the Driver Station phone from the R
 
 Note: `telemetry` is a predefined property in the programs you will be writing.
 
-* `telemetry.addLine(String string)`: Add a string to the telemetry buffer. Ex: `telemetry.addLine("Hello World!");` logs `Hello World!` to the Driver Station.
+* `telemetry.addLine(String string)`: Add a string to the telemetry buffer. Ex: `telemetry.addLine("Hello World!")` logs `Hello World!` to the Driver Station.
 
-* `telemetry.addData(String caption, Object data)`: This adds the string value of the data object (It can be a boolean (true/false), Integer (number), a String, or any other object) with the caption specified. Ex: `telemetry.addData("Hello", 100);` logs `Hello: 100` to the Driver Station.
+* `telemetry.addData(String caption, Object data)`: This adds the string value of the data object (It can be a boolean (true/false), Integer (number), a String, or any other object) with the caption specified. Ex: `telemetry.addData("Hello", 100)` logs `Hello: 100` to the Driver Station.
 
 ## Project:
 Log `Yay FTC!` to the Driver Station.
