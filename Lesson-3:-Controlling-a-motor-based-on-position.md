@@ -3,7 +3,7 @@
 As you have most likely already noticed, there is a field called Current Position in the window for a motor. This shows the motor's current position which is also accessible from the `getCurrentPosition` method of a motor.
 
 To reset the encoder, switch the motor's mode to STOP_AND_RESET_ENCODER, then switch it back to RUN_USING_ENCODER.
-These are explained in more depth in [Lesson 4: Motor modes](Lesson-4%3A-Motor-modes).
+These are explained in more depth in [Lesson 5: Motor modes](Lesson-5%3A-Motor-modes).
 
 ```java
 @Override
