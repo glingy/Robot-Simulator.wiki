@@ -2,7 +2,7 @@
 
 ### Telemetry:
 
-Lesson 0: Telemetry
+[Lesson 0: Telemetry](Lesson-0:-Telemetry)
 
 
 ### Motors:
