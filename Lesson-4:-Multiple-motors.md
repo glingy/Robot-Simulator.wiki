@@ -12,7 +12,6 @@ public void init() {
      mainMotor = hardwareMap.dcMotor.get("Main Motor");
      secondaryMotor = hardwareMap.dcMotor.get("Secondary Motor");
 }
-...
 ```
 
 ### Project:
