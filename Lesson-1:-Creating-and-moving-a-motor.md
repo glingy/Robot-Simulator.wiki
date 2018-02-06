@@ -27,4 +27,4 @@ public class L2 extends OpMode {
 ```
 
 ### Project:
-Your project is to create a motor (the variable name used doesn't matter and won't be checked, but name it something intelligible as above `exampleMotor`), with the hardware name `Main&nbsp;Motor`, and set the power value to half power in the forward direction.
+Your project is to create a motor (the variable name used doesn't matter and won't be checked, but name it something intelligible as above `exampleMotor`), assuming the name entered on the Robot Controller is `Main Motor`, and set the power value to half power in the forward direction.
