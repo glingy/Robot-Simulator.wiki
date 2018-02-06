@@ -12,9 +12,9 @@
 
 [Lesson 1: Creating and moving a motor](Lesson-1%3A-Creating-and-moving-a-motor)
 
-Lesson 2: Controlling that motor with a gamepad
+[Lesson 2: Controlling a motor with a gamepad](Lesson-2%3A-Controlling-a-motor-with-a-gamepad)
 
-Lesson 3: Controlling a motor based on position
+[Lesson 3: Controlling a motor based on position](Lesson-3%3A-Controlling-a-motor-based-on-position)
 
 Lesson 4: Multiple motors
 
