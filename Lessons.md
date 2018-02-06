@@ -16,9 +16,9 @@
 
 [Lesson 3: Controlling a motor based on position](Lesson-3%3A-Controlling-a-motor-based-on-position)
 
-Lesson 4: Multiple motors
+[Lesson 4: Multiple motors](Lesson-4%3A-Multiple-motors)
 
-Lesson 5: Motor modes
+[Lesson 5: Motor modes](Lesson-5%3A-Motor-modes)
 
 Lesson 6: Controlling multiple motors with a single gamepad button
 
