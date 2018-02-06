@@ -16,4 +16,4 @@ if (gamepad1.a) { // if the a button of the gamepad1 is pressed, then
 To use the gamepad with the simulator, look in the `SettingsManager` class in the `Teamcode` folder to change the keybindings. The defaults for gamepad1 are the letters they represent: `a: "a", b: "b", x: "x", y: "y"`.
 
 ### Project: 
-Use the motor created in the [last lesson](Lesson-1%3A-Creating-and-moving-a-motor), and make it move forwards when the x button is pressed, and backwards when the x button is not pressed.
+Use the motor created in the [last lesson](Lesson-1%3A-Creating-and-moving-a-motor), and make it move forwards when the x button on the first gamepad is pressed, and backwards when the x button is not pressed.
