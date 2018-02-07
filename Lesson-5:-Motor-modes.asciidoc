@@ -20,4 +20,4 @@ public void start() {
 ```
 
 ### Project:
-Make the mainMotor from the previous examples to run to 1000 encoder ticks if button A on gamepad 1 is pressed, 100 if neither is pressed, and -100 if button B on gamepad 1 is pressed at full power for each.
+Make the mainMotor from the previous examples to run to 1000 encoder ticks if button A on gamepad 1 is pressed, -100 if button B on gamepad 1 is pressed, and 100 if neither is pressed. Move at full power for each.
