@@ -23,7 +23,7 @@
 
 ### Servos:
 
-Lesson 6: Creating a 180˚ servo
+[Lesson 6: Creating a 180˚ servo](Lesson-6%3A-Creating-a-180˚-servo)
 
 Lesson 7: Controlling a 180˚ servo with a gamepad
 
