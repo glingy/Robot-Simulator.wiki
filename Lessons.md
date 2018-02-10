@@ -20,25 +20,23 @@
 
 [Lesson 5: Motor modes](Lesson-5%3A-Motor-modes)
 
-Lesson 6: Controlling multiple motors with a single gamepad button
-
 
 ### Servos:
 
-Lesson 7: Creating a 180˚ servo
+Lesson 6: Creating a 180˚ servo
 
-Lesson 8: Controlling a 180˚ servo with a gamepad
+Lesson 7: Controlling a 180˚ servo with a gamepad
 
-Lesson 9: Creating a continuous rotation servo
+Lesson 8: Creating a continuous rotation servo
 
-Lesson 10: Controlling a CRServo
+Lesson 9: Controlling a CRServo
 
 
 ### Sensors:
 
-Lesson 11: Creating a simulated light sensor
+Lesson 10: Creating a simulated light sensor
 
-Lesson 12: Controlling motor speeds with a simulated light sensor
+Lesson 11: Controlling motor speeds with a simulated light sensor
 
 
 
