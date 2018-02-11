@@ -1,4 +1,4 @@
-# Lesson 0: Telemetry
+# Lesson 00: Telemetry
 
 Telemetry is used to log information back to the Driver Station phone from the Robot Controller. In this simulator, it shows up in a white text box at the bottom of the window. There are two main functions to add data to the telemetry buffer which is transmitted when `telemetry.update()` is called.
 
