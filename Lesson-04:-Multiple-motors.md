@@ -1,4 +1,4 @@
-# Lesson 4: Multiple motors
+# Lesson 04: Multiple motors
 
 Just as you have been working with one motor, you can initialize multiple motors. Simply add the lines for another motor in the exact same way, with a different name on the Robot Controller.
 
