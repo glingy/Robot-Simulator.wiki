@@ -14,5 +14,5 @@ public void loop() {
 ```
 
 ### Project:
-Turn the motor introduced in [Lesson 1: Creating and moving a motor](Lesson-1%3A-Creating-and-moving-a-motor) forwards until its encoder reaches 100. When the current position reaches 100, reverse the direction of the motor so that it turns until -100. Once it reaches -100, toggle back to forwards and so on, keeping the motor moving in-between the interval of [-100, 100].
+Turn the motor introduced in [Lesson 01: Creating and moving a motor](Lesson-01%3A-Creating-and-moving-a-motor) forwards until its encoder reaches 100. When the current position reaches 100, reverse the direction of the motor so that it turns until -100. Once it reaches -100, toggle back to forwards and so on, keeping the motor moving in-between the interval of [-100, 100].
      
