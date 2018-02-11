@@ -25,18 +25,18 @@
 
 [Lesson 6: Creating a 180˚ servo](Lesson-6%3A-Creating-a-180˚-servo)
 
-[Lesson 7: Controlling a 180˚ servo with a gamepad]
+[Lesson 7: Controlling a 180˚ servo with a gamepad](Lesson-7%3A-Controlling-a-180˚-servo-with-a-gamepad)
 
-[Lesson 8: Creating a continuous rotation servo]
+[Lesson 8: Creating a continuous rotation servo](Lesson-8%3A-Creating-a-continuous-rotation-servo)
 
-[Lesson 9: Controlling a CRServo]
+[Lesson 9: Controlling a CRServo](Lesson-9%3A-Controlling-a-CRServo)
 
 
 ### Sensors:
 
-Lesson 10: Creating a simulated light sensor
+[Lesson 10: Creating a simulated light sensor](Lesson-10%3A-Creating-a-simulated-light-sensor)
 
-Lesson 11: Controlling motor speeds with a simulated light sensor
+[Lesson 11: Controlling motor speeds with a simulated light sensor](Lesson-11%3A-Controlling-motor-speeds-with-a-simulated-light-sensor)
 
 
 
