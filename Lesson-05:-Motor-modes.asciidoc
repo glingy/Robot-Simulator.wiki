@@ -1,4 +1,4 @@
-# Lesson 5: Motor modes
+# Lesson 05: Motor modes
 
 So far, you have been using only the default mode of the motors, which is to run using the encoder `(RUN_USING_ENCODER)`. This will make the motor run, attempting to maintain a constant velocity and using more power if necessary to achieve that velocity. One of the other modes is `RUN_WITHOUT_ENCODER` which makes the motor use the specified amount of power, and go as fast as it is able, but not to drain more power from the battery. The third mode is `RUN_TO_POSITION`, which makes the motor move with a maximum speed of the speed set with `setPower` in the direction needed to get to the encoder position requested with `setTargetPosition`.
 
