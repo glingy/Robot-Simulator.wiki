@@ -1,4 +1,4 @@
-# Lesson 6: Creating a 180˚ servo
+# Lesson 06: Creating a 180˚ servo
 Creating a servo is much like creating a DcMotor. Declare the servo instance and set it equal to a call to `hardwareMap`. 
 
 ```java
