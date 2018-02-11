@@ -1,4 +1,4 @@
-# Lesson 7: Controlling a 180˚ servo with a gamepad
+# Lesson 77: Controlling a 180˚ servo with a gamepad
 As before, you can control a servo with the gamepad.
 
 ### Project
