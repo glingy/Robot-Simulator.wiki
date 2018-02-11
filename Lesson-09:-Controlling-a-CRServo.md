@@ -1,3 +1,4 @@
+# Lesson 09: Controlling a CRServo
 This is very straightforward as you have already learned how to do this. The commands are the same as for a normal DcMotor, except it is only in `RUN_WITHOUT_ENCODER` mode and all methods using encoders are not there.
 
 ### Project:
