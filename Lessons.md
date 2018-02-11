@@ -5,31 +5,31 @@
 
 ### Telemetry:
 
-[Lesson 0: Telemetry](Lesson-0%3A-Telemetry)
+[Lesson 00: Telemetry](Lesson-00%3A-Telemetry)
 
 
 ### Motors:
 
-[Lesson 1: Creating and moving a motor](Lesson-1%3A-Creating-and-moving-a-motor)
+[Lesson 01: Creating and moving a motor](Lesson-01%3A-Creating-and-moving-a-motor)
 
-[Lesson 2: Controlling a motor with a gamepad](Lesson-2%3A-Controlling-a-motor-with-a-gamepad)
+[Lesson 02: Controlling a motor with a gamepad](Lesson-02%3A-Controlling-a-motor-with-a-gamepad)
 
-[Lesson 3: Controlling a motor based on position](Lesson-3%3A-Controlling-a-motor-based-on-position)
+[Lesson 03: Controlling a motor based on position](Lesson-03%3A-Controlling-a-motor-based-on-position)
 
-[Lesson 4: Multiple motors](Lesson-4%3A-Multiple-motors)
+[Lesson 04: Multiple motors](Lesson-04%3A-Multiple-motors)
 
-[Lesson 5: Motor modes](Lesson-5%3A-Motor-modes)
+[Lesson 05: Motor modes](Lesson-05%3A-Motor-modes)
 
 
 ### Servos:
 
-[Lesson 6: Creating a 180˚ servo](Lesson-6%3A-Creating-a-180˚-servo)
+[Lesson 06: Creating a 180˚ servo](Lesson-06%3A-Creating-a-180˚-servo)
 
-[Lesson 7: Controlling a 180˚ servo with a gamepad](Lesson-7%3A-Controlling-a-180˚-servo-with-a-gamepad)
+[Lesson 07: Controlling a 180˚ servo with a gamepad](Lesson-07%3A-Controlling-a-180˚-servo-with-a-gamepad)
 
-[Lesson 8: Creating a continuous rotation servo](Lesson-8%3A-Creating-a-continuous-rotation-servo)
+[Lesson 08: Creating a continuous rotation servo](Lesson-08%3A-Creating-a-continuous-rotation-servo)
 
-[Lesson 9: Controlling a CRServo](Lesson-9%3A-Controlling-a-CRServo)
+[Lesson 09: Controlling a CRServo](Lesson-09%3A-Controlling-a-CRServo)
 
 
 ### Sensors:
