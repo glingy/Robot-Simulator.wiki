@@ -1,1 +1,2 @@
 # Lesson 10: Creating a simulated light sensor
+Light sensors are created the same as any other hardware device, and is used to read the light intensity of surroundings. Instead of explaining the light sensor's methods, take a look at it's [interface](../tree/master/.gitignore).
