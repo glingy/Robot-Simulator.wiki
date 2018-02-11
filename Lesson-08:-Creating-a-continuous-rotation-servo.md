@@ -1,4 +1,4 @@
-# Lesson 8: Creating a continuous rotation servo
+# Lesson 08: Creating a continuous rotation servo
 A CRServo is a very simple DcMotor that is weak and has no encoder. You can set the power and the direction. That is it.
 
 Declare it as normal:
