@@ -25,11 +25,11 @@
 
 [Lesson 6: Creating a 180˚ servo](Lesson-6%3A-Creating-a-180˚-servo)
 
-Lesson 7: Controlling a 180˚ servo with a gamepad
+[Lesson 7: Controlling a 180˚ servo with a gamepad]
 
-Lesson 8: Creating a continuous rotation servo
+[Lesson 8: Creating a continuous rotation servo]
 
-Lesson 9: Controlling a CRServo
+[Lesson 9: Controlling a CRServo]
 
 
 ### Sensors:
