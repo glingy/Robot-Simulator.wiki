@@ -1,4 +1,4 @@
-# Lesson 1: Creating and moving a motor
+# Lesson 01: Creating and moving a motor
 
 Motors are instances of the DcMotor class. This class has several methods to allow you to move motors how you want. In this lesson, you will learn how to connect to a motor and move it.
 
